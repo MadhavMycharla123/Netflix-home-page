@@ -3,32 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Watch unlimited movies, TV shows, and more on Netflix. Stream anywhere. Cancel anytime.">
-    <title>Netflix India – Watch TV Shows Online, Watch Movies Online</title>
+    <meta name="description" content="An independent front-end design exercise with a searchable FAQ.">
+    <title>Streaming homepage · Design exercise</title>
     <link rel="stylesheet" href="style.css">
+<style>
+.header{background-image:linear-gradient(90deg,#09080be6,#140d17a1),url('header-image.png')!important;background-size:cover;background-position:center}.header .header-content{width:min(90%,760px);max-width:760px}.header h1{font-size:clamp(34px,6vw,68px);line-height:1.08;text-wrap:balance}.demo-action,footer a.demo-action{display:inline-block;background:#d9203c;color:white;padding:13px 22px;border-radius:7px;text-decoration:none;font-weight:600;margin:12px 6px}.demo-action.secondary{background:#ffffff22;border:1px solid #ffffff66}.faq input[type=search]{width:min(100%,680px);font:inherit;border:1px solid #666;background:#16171d;color:white;padding:16px;border-radius:10px;margin:22px auto 12px}.faq li[hidden]{display:none!important}#features,.faq{scroll-margin-top:18px}.faq details{padding:16px;background:#242427;margin:8px 0;text-align:left;border-radius:8px}.faq summary{cursor:pointer;font-size:18px}.faq details p{margin:12px 0 0;line-height:1.6}.faq ul{max-width:780px;margin:auto}.demo-footer{text-align:center;padding:36px 15px;color:#bbb}.demo-footer a{color:white}nav a{color:white;text-decoration:none}@media(max-width:640px){.header .header-content{margin:0 auto}.header .logo{max-width:100px}.header nav{gap:8px}.header .demo-action{font-size:14px;padding:12px}.features .row{display:flex;flex-direction:column;gap:12px}.features .img-col{order:2}}
+</style>
 </head>
 <body>
 
-<header class="header">
-    <nav>
-        <a href="#"><img src="images/logo.png" alt="Netflix Logo" class="logo"></a>
-        <div>
-            <button class="language-btn">English <img src="images/down-icon.png" alt="Dropdown"></button>
-            <button>Sign In</button>
-        </div>
-    </nav>
+<header class="header" id="top">
+    <nav><strong>STREAMING / UI STUDY</strong><a href="#faq">FAQ ↓</a></nav>
     <div class="header-content">
         <h1>Unlimited movies, TV shows and more</h1>
         <h3>Watch anywhere. Cancel anytime.</h3>
-        <p>Ready to watch? Enter your email to create or restart your membership.</p>
-        <form class="email-signup">
-            <input type="email" placeholder="Email address" required>
-            <button type="submit">Get Started</button>
-        </form>
+        <p>Independent design exercise · No sign-in or subscription</p><a class="demo-action" href="#features">Explore features ↓</a><a class="demo-action secondary" href="#faq">Browse FAQ</a>
     </div>
 </header>
 
-<main>
+<main id="features">
     <section class="features">
         <div class="row">
             <div class="text-col">
@@ -36,12 +29,12 @@
                 <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
             </div>
             <div class="img-col">
-                <img src="images/feature-1.png" alt="Watch on TV">
+                <img src="feature-1.png" alt="Watch on TV">
             </div>
         </div>
         <div class="row">
             <div class="img-col">
-                <img src="images/w.png" alt="Download shows">
+                <img src="w.png" alt="Download shows">
             </div>
             <div class="text-col">
                 <h2>Download your shows to watch offline</h2>
@@ -54,12 +47,12 @@
                 <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
             </div>
             <div class="img-col">
-                <img src="images/feature-3.png" alt="Watch everywhere">
+                <img src="feature-3.png" alt="Watch everywhere">
             </div>
         </div>
         <div class="row">
             <div class="img-col">
-                <img src="images/feature-4.png" alt="Kids profiles">
+                <img src="feature-4.png" alt="Kids profiles">
             </div>
             <div class="text-col">
                 <h2>Create profiles for kids</h2>
@@ -68,7 +61,7 @@
         </div>
     </section>
 
-    <section class="faq">
+    <section class="faq" id="faq">
         <h2>Frequently Asked Questions</h2>
         <ul class="queries">
             <li>
@@ -117,42 +110,14 @@
                 </div>
             </li>
         </ul>
-        <small>Ready to watch? Enter your email to create or restart your membership.</small>
-        <form class="email-signup">
-            <input type="email" placeholder="Email address" required>
-            <button type="submit">Get Started</button>
-        </form>
+        
     </section>
 </main>
 
-<footer class="footer">
-    <h2>Questions? Call 000-800-919-1694</h2>
-    <div class="row">
-        <div class="col">
-            <a href="#">FAQ</a>
-            <a href="#">Media Centre</a>
-            <a href="#">Ways to Watch</a>
-            <a href="#">Cookie Preferences</a>
-            <a href="#">Speed Test</a>
-        </div>
-        <div class="col">
-            <a href="#">Help Centre</a>
-            <a href="#">Investor Relations</a>
-            <a href="#">Terms of Use</a>
-            <a href="#">Corporate Information</a>
-            <a href="#">Legal Notices</a>
-        </div>
-        <div class="col">
-            <a href="#">Account</a>
-            <a href="#">Jobs</a>
-            <a href="#">Privacy</a>
-            <a href="#">Contact Us</a>
-            <a href="#">Only on Netflix</a>
-        </div>
-    </div>
-    <button class="language-btn">English <img src="images/down-icon.png" alt="Dropdown"></button>
-    <p class="end">Netflix India</p>
-</footer>
+<footer class="demo-footer">Unofficial student project · <a href="#top">Back to top ↑</a></footer>
 
+<script>
+(()=>{const faq=document.querySelector('.faq'),list=faq.querySelector('ul'),search=document.createElement('input'),status=document.createElement('div');search.type='search';search.placeholder='Search the questions and answers';search.setAttribute('aria-label',search.placeholder);status.setAttribute('role','status');list.before(search,status);for(const li of list.children){const label=li.querySelector('label'),answer=li.querySelector('.content');if(!label||!answer)continue;const d=document.createElement('details'),s=document.createElement('summary');s.textContent=label.textContent;d.append(s,...answer.childNodes);li.replaceChildren(d)}search.oninput=()=>{let n=0;for(const item of list.children){item.hidden=!item.textContent.toLowerCase().includes(search.value.trim().toLowerCase());if(!item.hidden)n++}status.textContent=n?n+' matching questions':'No matches. Try another word.'}})();
+</script>
 </body>
 </html>
